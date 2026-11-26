@@ -14,27 +14,6 @@
       const siteStyles = document.getElementById("site-styles");
       siteStyles.href = `styles.css?v=${encodeURIComponent(document.lastModified)}`;
     </script>
-    <style>
-      a:link {
-        text-decoration: none;
-      }
-      a:hover {
-        text-decoration: underline;
-      }
-      .headshots {
-        padding-top: 1.2em;
-        text-align: center;
-      }
-      .headshots img {
-        margin-bottom: 0.4em;
-        aspect-ratio: 1 / 1;
-        object-fit: cover;
-        border-radius: 50%;
-      }
-      h3 {
-        font-size: 1.2em;
-      }
-    </style>
   </head>
   <body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
@@ -49,16 +28,10 @@
               <a class="nav-link" href="#about">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#speakers">Keynotes</a>
-            </li>
-            <li class="nav-item">
               <a class="nav-link" href="cfp.html">Call</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#graduation-spotlights">Graduation Spotlights</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#important-dates">Dates</a>
+              <a class="nav-link" href="#speakers">Keynotes</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#schedule">Schedule</a>
@@ -88,6 +61,8 @@
             <a href="https://neurips.cc/Conferences/2026" style="color: rgb(10, 88, 202);" class="link-underline link-underline-opacity-0 link-underline-opacity-100-hover">NeurIPS'26</a> Workshop
             <br>
             Atlanta, Saturday, December 12, 2026
+            <br>
+            Room: C102 (Aud)
           </p>
         </div>
       </div>
@@ -157,112 +132,38 @@
         </div>
       </div>
     </div>
-    <!-- Call for Contributions -->
-    <section class="call-for-contributions py-5" id="call-for-contributions">
-      <div class="container">
-        <h2>Call for Contributions</h2>
-        <section class="mt-4" id="call-for-papers">
-          <h3>Call for Papers</h3>
-          <p>
-            We invite submissions that connect economic ideas to core questions in theoretical and applied machine learning.
-          </p>
-          <div class="alert alert-light fw-normal text-center mt-4 mb-0">
-            <div><span class="fw-semibold">Submission deadline:</span> <time datetime="2026-08-29">August 29, 2026</time> (Anywhere on Earth)</div>
-            <div>Paper submissions are now closed. Full call for papers available here: <a href="cfp.html">Call for Papers</a></div>
-          </div>
-        </section>
-        <section class="mt-5 pt-4 border-top" id="graduation-spotlights">
-          <h3>Graduation Spotlights</h3>
-          <p>
-            Alongside the paper program, EconML will host <b>Graduation Spotlights</b>, a lightning-talk session for participants approaching graduation or who have recently graduated. Each participant will have 5 minutes to introduce themselves however they see fit: by presenting an interesting problem or result, sharing an overview of their research, or describing questions they are curious about and plan to pursue next.
-          </p>
-          <p>
-            Participation does not require a submission to the workshop, and participants presenting a paper are equally welcome to take a slot. Slots are limited and will be allocated with an eye toward breadth across topics, institutions, and career stages. Presentations will be given in-person in Atlanta.
-          </p>
-          <div class="alert alert-light fw-normal text-center mt-4 mb-0">
-            <div><span class="fw-semibold">Application deadline:</span> <time datetime="2026-10-20">October 20, 2026</time> (Anywhere on Earth)</div>
-            <div>Graduation Spotlights applications are now closed.</div>
-          </div>
-        </section>
-      </div>
-    </section>
-    <!-- Important Dates -->
-    <section class="important-dates py-5" id="important-dates">
-      <div class="container">
-        <div class="mb-4">
-          <h2>Important Dates</h2>
-        </div>
-        <ol class="date-timeline list-unstyled mb-0">
-          <li class="date-timeline-item">
-            <div class="date-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <path d="M14 2v6h6"></path>
-                <path d="M8 13h8M8 17h8"></path>
-              </svg>
-            </div>
-            <div class="date-timeline-content">
-              <h3>Paper Submission</h3>
-              <p class="date-value mb-0"><time datetime="2026-08-29">August 29, 2026</time> (Anywhere on Earth)</p>
-            </div>
-          </li>
-          <li class="date-timeline-item">
-            <div class="date-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
-                <path d="m3 7 9 6 9-6"></path>
-              </svg>
-            </div>
-            <div class="date-timeline-content">
-              <h3>Author Notification</h3>
-              <p class="date-value mb-0"><time datetime="2026-09-29">September 29, 2026</time> (Anywhere on Earth)</p>
-            </div>
-          </li>
-          <li class="date-timeline-item">
-            <div class="date-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <path d="m2 10 10-5 10 5-10 5-10-5z"></path>
-                <path d="M6 12.5V17c3.5 2.5 8.5 2.5 12 0v-4.5"></path>
-                <path d="M22 10v6"></path>
-              </svg>
-            </div>
-            <div class="date-timeline-content">
-              <h3>Graduation Spotlights Application</h3>
-              <p class="date-value mb-0"><time datetime="2026-10-20">October 20, 2026</time> (Anywhere on Earth)</p>
-            </div>
-          </li>
-          <li class="date-timeline-item">
-            <div class="date-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <circle cx="12" cy="12" r="9"></circle>
-                <path d="m8 12 3 3 5-6"></path>
-              </svg>
-            </div>
-            <div class="date-timeline-content">
-              <h3>Camera Ready</h3>
-              <p class="date-value mb-0"><time datetime="2026-11-05">November 5, 2026</time> (Anywhere on Earth)</p>
-            </div>
-          </li>
-          <li class="date-timeline-item">
-            <div class="date-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                <rect x="3" y="5" width="18" height="16" rx="2"></rect>
-                <path d="M16 3v4M8 3v4M3 10h18"></path>
-              </svg>
-            </div>
-            <div class="date-timeline-content">
-              <h3>Workshop Date</h3>
-              <p class="date-value mb-0"><time datetime="2026-12-12">Saturday, December 12, 2026</time></p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
     <!-- Schedule -->
     <div class="container my-5" id="schedule">
       <h2>Schedule</h2>
-      <div class="alert alert-light text-center fw-semibold mt-4 mb-0" role="status">
-        Schedule details to be announced.
+      <table class="schedule-table mt-3">
+        <thead class="visually-hidden">
+          <tr><th scope="col">Time</th><th scope="col">Session</th></tr>
+        </thead>
+        <tbody>
+          <tr class="schedule-remarks"><td class="schedule-time"><time>9:00</time></td><td>Opening remarks</td></tr>
+          <tr class="schedule-keynote"><td class="schedule-time"><time>9:15</time></td><td>Keynote</td></tr>
+          <tr class="schedule-keynote"><td class="schedule-time"><time>9:45</time></td><td>Keynote</td></tr>
+          <tr class="schedule-talk"><td class="schedule-time"><time>10:15</time></td><td>Contributed talks</td></tr>
+          <tr class="schedule-break"><td class="schedule-time"><time>10:40</time></td><td>Break</td></tr>
+          <tr class="schedule-poster"><td class="schedule-time"><time>11:00</time></td><td>Poster session</td></tr>
+          <tr class="schedule-break"><td class="schedule-time"><time>12:00</time></td><td>Lunch break</td></tr>
+          <tr class="schedule-keynote"><td class="schedule-time"><time>13:30</time></td><td>Keynote</td></tr>
+          <tr class="schedule-talk"><td class="schedule-time"><time>14:00</time></td><td>Contributed talk</td></tr>
+          <tr class="schedule-keynote"><td class="schedule-time"><time>14:15</time></td><td>Keynote</td></tr>
+          <tr class="schedule-spotlight"><td class="schedule-time"><time>14:45</time></td><td>Graduation Spotlights</td></tr>
+          <tr class="schedule-break"><td class="schedule-time"><time>15:30</time></td><td>Coffee break</td></tr>
+          <tr class="schedule-keynote"><td class="schedule-time"><time>16:00</time></td><td>Keynote</td></tr>
+          <tr class="schedule-talk"><td class="schedule-time"><time>16:30</time></td><td>Contributed talks</td></tr>
+          <tr class="schedule-remarks"><td class="schedule-time"><time>16:55</time></td><td>Concluding remarks</td></tr>
+        </tbody>
+      </table>
+      <div class="schedule-notes">
+        <p>Notes:</p>
+        <ul>
+          <li>The schedule will be updated as the workshop approaches.</li>
+          <li>Poster presenters: please see the <a href="https://neurips.cc/Conferences/2026/PosterInstructions">NeurIPS 2026 poster instructions</a>.</li>
+          <li>Archived calls are available here: <a href="cfp.html">Call for Papers</a> and <a href="cfp.html#graduation-spotlights">Graduation Spotlights</a>.</li>
+        </ul>
       </div>
     </div>
     <!-- Organizers -->

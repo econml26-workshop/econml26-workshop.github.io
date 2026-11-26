@@ -1,4 +1,32 @@
 /*
+ * Shared base styles
+ */
+
+a:link {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.headshots {
+  padding-top: 1.2em;
+  text-align: center;
+}
+
+.headshots img {
+  margin-bottom: 0.4em;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+/*
  * Custom CSS
  */
 
@@ -131,12 +159,12 @@ h6,
   border-block: 1px solid rgba(10, 88, 202, 0.18);
 }
 
-.call-for-contributions h3 {
-  font-size: 1.5rem;
+.call-for-contributions h2 {
+  margin-bottom: 1rem;
 }
 
 .call-for-contributions h4 {
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
   color: var(--econml-blue-dark);
   font-size: 1.25rem;
   font-weight: 700;
@@ -156,118 +184,91 @@ h6,
   word-break: break-word;
 }
 
-.important-dates {
-  background: linear-gradient(180deg, var(--econml-blue-soft), #f8faff);
-  border-block: 1px solid rgba(10, 88, 202, 0.1);
+.schedule-table {
+  width: 100%;
+  max-width: 40rem;
+  border-collapse: collapse;
 }
 
-.date-timeline {
-  position: relative;
-  max-width: 54rem;
-}
-
-.date-timeline::before {
-  position: absolute;
-  top: 1.5rem;
-  bottom: 1.5rem;
-  left: 1.5rem;
-  width: 2px;
-  content: "";
-  background-color: rgba(10, 88, 202, 0.34);
-  transform: translateX(-50%);
-}
-
-.date-timeline-item {
-  position: relative;
-  display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr);
-  column-gap: 1.5rem;
-  align-items: center;
-  min-height: 4.5rem;
-  padding-bottom: 1.35rem;
+.schedule-table td {
+  padding: 0.65rem 0;
   border-bottom: 1px solid rgba(10, 88, 202, 0.14);
+  vertical-align: baseline;
 }
 
-.date-timeline-item:not(:last-child) {
-  margin-bottom: 1.25rem;
-}
-
-.date-timeline-item:last-child {
-  padding-bottom: 0;
+.schedule-table tr:last-child td {
   border-bottom: 0;
 }
 
-.date-timeline-content {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.9fr);
-  column-gap: 2rem;
-  align-items: baseline;
-}
-
-.date-icon {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 3rem;
-  height: 3rem;
-  color: var(--econml-blue);
-  background-color: #fff;
-  border: 2px solid rgba(10, 88, 202, 0.58);
-  border-radius: 50%;
-  box-shadow: 0 0 0 0.35rem var(--econml-blue-soft);
-}
-
-.date-icon svg {
-  width: 1.35rem;
-  height: 1.35rem;
-}
-
-.date-timeline-content h3 {
-  margin: 0;
+.schedule-table .schedule-time {
+  width: 5.5rem;
+  padding-right: 1.5rem;
   color: var(--econml-blue-dark);
-  font-family: "Lora", serif;
-  font-size: 1.2rem;
-  font-weight: 700;
-  letter-spacing: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.date-value {
-  color: var(--bs-gray-800);
-  font-size: 1.05rem;
+.schedule-table tr {
+  --slot-color: var(--bs-gray-500);
+}
+
+.schedule-table .schedule-remarks { --slot-color: #5aaee0; }
+.schedule-table .schedule-keynote { --slot-color: #2e9e5b; }
+.schedule-table .schedule-talk,
+.schedule-table .schedule-spotlight { --slot-color: #d6478a; }
+.schedule-table .schedule-poster { --slot-color: #7a4fc0; }
+.schedule-table .schedule-break { --slot-color: #e0b01e; }
+
+.schedule-table td:not(.schedule-time) {
+  font-weight: 500;
+}
+
+.schedule-table td:not(.schedule-time)::before {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.75rem;
+  content: "";
+  background-color: var(--slot-color);
+  border-radius: 50%;
+}
+
+.schedule-table .schedule-break td {
+  color: var(--bs-gray-600);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.schedule-table .schedule-break td:not(.schedule-time)::before {
+  background-color: transparent;
+  border: 2px solid var(--slot-color);
+}
+
+.schedule-table .schedule-break .schedule-time {
+  color: var(--bs-gray-600);
+  font-style: normal;
+}
+
+.schedule-notes {
+  max-width: 40rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  color: var(--bs-gray-700);
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(10, 88, 202, 0.14);
+}
+
+.schedule-notes p {
+  margin-bottom: 0.4rem;
   font-weight: 600;
 }
 
-.date-note {
-  grid-column: 2;
-  color: var(--bs-gray-600);
-  font-size: 0.9rem;
+.schedule-notes ul {
+  margin-bottom: 0;
+  padding-left: 1.2rem;
 }
 
-@media (max-width: 767.98px) {
-  .date-timeline::before {
-    top: 1.375rem;
-    bottom: 1.375rem;
-    left: 1.375rem;
-  }
-
-  .date-timeline-item {
-    grid-template-columns: 2.75rem minmax(0, 1fr);
-    column-gap: 1rem;
-  }
-
-  .date-icon {
-    width: 2.75rem;
-    height: 2.75rem;
-  }
-
-  .date-timeline-content {
-    grid-template-columns: 1fr;
-    row-gap: 0.35rem;
-  }
-
-  .date-note {
-    grid-column: 1;
-  }
+.schedule-notes li {
+  margin-bottom: 0.3rem;
 }
