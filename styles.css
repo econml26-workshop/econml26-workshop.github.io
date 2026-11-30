@@ -220,11 +220,11 @@ h6,
 .schedule-table .schedule-poster { --slot-color: #7a4fc0; }
 .schedule-table .schedule-break { --slot-color: #e0b01e; }
 
-.schedule-table td:not(.schedule-time) {
+.schedule-table .schedule-session {
   font-weight: 500;
 }
 
-.schedule-table td:not(.schedule-time)::before {
+.schedule-table .schedule-session::before {
   display: inline-block;
   width: 0.7rem;
   height: 0.7rem;
@@ -234,13 +234,24 @@ h6,
   border-radius: 50%;
 }
 
+.schedule-table .schedule-session {
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 576px) {
+  .schedule-table .schedule-session {
+    width: 1%;
+    white-space: nowrap;
+  }
+}
+
 .schedule-table .schedule-break td {
   color: var(--bs-gray-600);
   font-style: italic;
   font-weight: 400;
 }
 
-.schedule-table .schedule-break td:not(.schedule-time)::before {
+.schedule-table .schedule-break .schedule-session::before {
   background-color: transparent;
   border: 2px solid var(--slot-color);
 }
