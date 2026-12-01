@@ -358,16 +358,10 @@ h6,
   font-size: 0.95rem;
 }
 
-.paper-badge {
-  display: inline-block;
-  margin-left: 0.4rem;
-  padding: 0.1rem 0.45rem;
-  color: #a8306a;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  vertical-align: 0.1em;
-  background-color: #fbe9f1;
-  border-radius: 0.3rem;
+
+.paper-list .paper-note {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--bs-gray-600);
+  font-size: 0.875rem;
 }
