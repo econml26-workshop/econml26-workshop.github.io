@@ -245,6 +245,45 @@ h6,
   }
 }
 
+/* On narrow screens, drop the details/links column below the session title. */
+@media (max-width: 575.98px) {
+  .schedule-table,
+  .schedule-table tbody {
+    display: block;
+  }
+
+  .schedule-table tbody tr {
+    display: grid;
+    grid-template-columns: 5.5rem 1fr;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid rgba(10, 88, 202, 0.14);
+  }
+
+  .schedule-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .schedule-table tbody td {
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .schedule-table .schedule-session {
+    padding-right: 0;
+  }
+
+  .schedule-table .schedule-speaker {
+    grid-column: 2;
+    /* Indent to line up with the session text, past the colored dot. */
+    padding-left: 1.45rem;
+    margin-top: 0.15rem;
+  }
+
+  .schedule-table .schedule-speaker:empty {
+    display: none;
+  }
+}
+
 .schedule-table .schedule-break td {
   color: var(--bs-gray-600);
   font-style: italic;
@@ -282,4 +321,53 @@ h6,
 
 .schedule-notes li {
   margin-bottom: 0.3rem;
+}
+
+.papers-subtitle {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  color: var(--econml-blue-dark);
+  font-size: 1.3rem;
+}
+
+.paper-list {
+  max-width: 52rem;
+  margin-bottom: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.paper-list li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid rgba(10, 88, 202, 0.14);
+}
+
+.paper-list li:last-child {
+  border-bottom: 0;
+}
+
+.paper-list .paper-title {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.paper-list .paper-authors {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--bs-gray-700);
+  font-size: 0.95rem;
+}
+
+.paper-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.1rem 0.45rem;
+  color: #a8306a;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  vertical-align: 0.1em;
+  background-color: #fbe9f1;
+  border-radius: 0.3rem;
 }
