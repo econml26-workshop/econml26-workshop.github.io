@@ -186,8 +186,15 @@ h6,
 
 .schedule-table {
   width: 100%;
-  max-width: 40rem;
+  max-width: 52rem;
   border-collapse: collapse;
+}
+
+/* On laptop-width screens and up, use the full container so talk titles fit on one line. */
+@media (min-width: 1200px) {
+  .schedule-table {
+    max-width: none;
+  }
 }
 
 .schedule-table td {
@@ -221,7 +228,7 @@ h6,
 .schedule-table .schedule-break { --slot-color: #e0b01e; }
 
 .schedule-table .schedule-session {
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .schedule-table .schedule-session::before {
@@ -245,6 +252,73 @@ h6,
   }
 }
 
+.schedule-table .schedule-primary {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.schedule-table .schedule-secondary {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--bs-gray-700);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.schedule-table .schedule-talk-title {
+  color: var(--bs-body-color);
+  font-style: italic;
+}
+
+.schedule-table .presenter {
+  text-decoration: underline;
+  text-decoration-color: rgba(33, 37, 41, 0.15);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.schedule-details {
+  margin-top: 0.3rem;
+}
+
+.schedule-details summary {
+  width: fit-content;
+  color: var(--econml-blue);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.schedule-details summary:hover {
+  text-decoration: underline;
+}
+
+.schedule-details-body {
+  max-width: 46rem;
+  margin: 0.4rem 0 0.25rem;
+  padding-left: 0.85rem;
+  color: var(--bs-gray-700);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  border-left: 2px solid rgba(10, 88, 202, 0.18);
+}
+
+.schedule-details-body p {
+  margin-bottom: 0.6rem;
+}
+
+.schedule-details-body p:last-child {
+  margin-bottom: 0;
+}
+
+.schedule-details-body .schedule-details-label {
+  margin-bottom: 0.2rem;
+  color: var(--econml-blue-dark);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 /* On narrow screens, drop the details/links column below the session title. */
 @media (max-width: 575.98px) {
   .schedule-table,
@@ -254,7 +328,7 @@ h6,
 
   .schedule-table tbody tr {
     display: grid;
-    grid-template-columns: 5.5rem 1fr;
+    grid-template-columns: 4.1rem 1fr;
     padding: 0.65rem 0;
     border-bottom: 1px solid rgba(10, 88, 202, 0.14);
   }
@@ -266,6 +340,11 @@ h6,
   .schedule-table tbody td {
     padding: 0;
     border-bottom: 0;
+  }
+
+  .schedule-table .schedule-time {
+    width: auto;
+    padding-right: 0;
   }
 
   .schedule-table .schedule-session {
@@ -301,12 +380,18 @@ h6,
 }
 
 .schedule-notes {
-  max-width: 40rem;
+  max-width: 52rem;
   margin-top: 1.5rem;
   padding-top: 1rem;
   color: var(--bs-gray-700);
   font-size: 0.95rem;
   border-top: 1px solid rgba(10, 88, 202, 0.14);
+}
+
+@media (min-width: 1200px) {
+  .schedule-notes {
+    max-width: none;
+  }
 }
 
 .schedule-notes p {
