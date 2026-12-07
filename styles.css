@@ -426,6 +426,13 @@ h6,
   list-style: none;
 }
 
+/* On laptop-width screens and up, use the full container so paper titles fit on one line. */
+@media (min-width: 1200px) {
+  .paper-list {
+    max-width: none;
+  }
+}
+
 .paper-list li {
   padding: 0.65rem 0;
   border-bottom: 1px solid rgba(10, 88, 202, 0.14);
