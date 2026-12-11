@@ -49,6 +49,13 @@ h6,
   letter-spacing: -0.02em;
 }
 
+/* Uniform spacing below section (h2) and subsection (h3, h4) headers. */
+h2,
+h3,
+h4 {
+  margin-bottom: 1rem;
+}
+
 .speaker-grid a,
 .organizer-grid a {
   display: block;
@@ -132,7 +139,6 @@ h6,
 
 .theme-card h3,
 .theme-card h4 {
-  margin-bottom: 1rem;
   color: var(--econml-blue-dark);
   font-size: 1.35rem;
 }
@@ -159,12 +165,7 @@ h6,
   border-block: 1px solid rgba(10, 88, 202, 0.18);
 }
 
-.call-for-contributions h2 {
-  margin-bottom: 1rem;
-}
-
 .call-for-contributions h4 {
-  margin-bottom: 1rem;
   color: var(--econml-blue-dark);
   font-size: 1.25rem;
   font-weight: 700;
@@ -414,7 +415,6 @@ h6,
 
 .papers-subtitle {
   margin-top: 1.75rem;
-  margin-bottom: 0.75rem;
   color: var(--econml-blue-dark);
   font-size: 1.3rem;
 }
